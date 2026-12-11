@@ -56,3 +56,4 @@ What else was evaluated, and why it was rejected.
 | [0025](0025-authorization-permission-catalog-and-scoped-roles.md) | Authorization — permission catalog and scoped roles |
 | [0026](0026-subscriptions-state-vs-purchases-history.md) | Subscriptions vs. purchases — state vs. history |
 | [0027](0027-content-versioning-adopt-existing-pattern.md) | Content versioning — adopt existing pattern (supersedes ADR-0011) |
+| [0028](0028-go-backend-package-structure-by-domain.md) | Go backend package structure — modular monolith by domain (refines ADR-0016) |
