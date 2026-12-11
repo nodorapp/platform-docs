@@ -53,3 +53,6 @@ What else was evaluated, and why it was rejected.
 | [0022](0022-multi-device-session-management.md) | Multi-device session management |
 | [0023](0023-cicd-pipeline-github-actions.md) | CI/CD pipeline — GitHub Actions |
 | [0024](0024-english-as-the-documentation-and-code-language.md) | English as the documentation and code language |
+| [0025](0025-authorization-permission-catalog-and-scoped-roles.md) | Authorization — permission catalog and scoped roles |
+| [0026](0026-subscriptions-state-vs-purchases-history.md) | Subscriptions vs. purchases — state vs. history |
+| [0027](0027-content-versioning-adopt-existing-pattern.md) | Content versioning — adopt existing pattern (supersedes ADR-0011) |

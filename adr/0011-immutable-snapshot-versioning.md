@@ -1,6 +1,6 @@
 # ADR-0011: Versioning via immutable snapshots
 
-**Status:** Accepted
+**Status:** Superseded by ADR-0027
 **Date:** 2026-12-10
 
 ## Context
