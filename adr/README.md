@@ -1,0 +1,55 @@
+# Architecture Decision Records
+
+This directory is the single source of truth for Nodora's architecture and product decisions. Each file is one decision: its context, what was decided, the consequences of that choice, and the alternatives that were ruled out.
+
+Numbers are sequential and never reused or renumbered, even if a decision is later superseded — a superseding ADR says so explicitly in its own text and links back to the one it replaces.
+
+## Format
+
+```
+# ADR-XXXX: Title
+
+**Status:** Accepted | Superseded by ADR-YYYY | Deprecated
+**Date:** YYYY-MM-DD
+
+## Context
+Why this decision needed to be made — the constraint or problem that forced a choice.
+
+## Decision
+What was decided, stated plainly.
+
+## Consequences
+What this choice gets you, and what it costs or gives up.
+
+## Alternatives considered
+What else was evaluated, and why it was rejected.
+```
+
+## Index
+
+| ADR | Title |
+| --- | --- |
+| [0001](0001-modular-monolith-not-microservices.md) | Modular monolith, not microservices |
+| [0002](0002-multi-tenant-data-model-and-rbac.md) | Multi-tenant data model and RBAC |
+| [0003](0003-offline-first-sync-with-cursor-and-idempotency.md) | Offline-first sync with cursor and idempotency |
+| [0004](0004-go-backend-python-worker.md) | Go backend + Python worker |
+| [0005](0005-flutter-for-mobile.md) | Flutter for mobile |
+| [0006](0006-astro-react-web-frontend.md) | Web frontend — Astro + React (SPA) |
+| [0007](0007-rest-api-not-graphql.md) | REST API, not GraphQL |
+| [0008](0008-digitalocean-infrastructure.md) | Infrastructure on DigitalOcean |
+| [0009](0009-stripe-billing-no-revenuecat-iap.md) | Payments — Stripe Billing, no RevenueCat/IAP |
+| [0010](0010-plans-and-entitlements-engine.md) | Plans and entitlements engine |
+| [0011](0011-immutable-snapshot-versioning.md) | Versioning via immutable snapshots |
+| [0012](0012-resend-transactional-email.md) | Transactional email — Resend |
+| [0013](0013-leaflet-openstreetmap-maps.md) | Maps — Leaflet + OpenStreetMap |
+| [0014](0014-chartjs-for-dashboard-charts.md) | Charts — Chart.js |
+| [0015](0015-no-custom-superadmin-analytics-in-mvp.md) | Superadmin analytics — no custom tooling in the MVP |
+| [0016](0016-hexagonal-backend-architecture.md) | Internal backend architecture — hexagonal (ports & adapters) |
+| [0017](0017-database-migrations.md) | Database migrations |
+| [0018](0018-task-management-github-projects.md) | Task management |
+| [0019](0019-authentication-and-tokens.md) | Authentication and tokens |
+| [0020](0020-observability-logs-and-metrics.md) | Observability (logs and metrics) |
+| [0021](0021-mobile-to-web-purchase-conversion-flow.md) | Mobile-to-web conversion flow for purchases |
+| [0022](0022-multi-device-session-management.md) | Multi-device session management |
+| [0023](0023-cicd-pipeline-github-actions.md) | CI/CD pipeline — GitHub Actions |
+| [0024](0024-english-as-the-documentation-and-code-language.md) | English as the documentation and code language |
