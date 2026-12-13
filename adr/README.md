@@ -57,3 +57,8 @@ What else was evaluated, and why it was rejected.
 | [0026](0026-subscriptions-state-vs-purchases-history.md) | Subscriptions vs. purchases — state vs. history |
 | [0027](0027-content-versioning-adopt-existing-pattern.md) | Content versioning — adopt existing pattern (supersedes ADR-0011) |
 | [0028](0028-go-backend-package-structure-by-domain.md) | Go backend package structure — modular monolith by domain (refines ADR-0016) |
+| [0029](0029-firebase-to-backend-session-exchange.md) | Firebase ID token exchanged once for the backend's own session |
+| [0030](0030-project-organization-ceiling-role-is-a-permission-bound.md) | A linked organization's ceiling role bounds its members' project roles by permission subset |
+| [0031](0031-offline-sync-scope-and-protocol.md) | Offline sync — scope, push, and pull protocol (refines ADR-0003) |
+| [0032](0032-support-tickets.md) | Support tickets added to the domain |
+| [0033](0033-checkout-link-redemption-and-entitlements-engine.md) | Checkout-link redemption and the entitlements engine (refines ADR-0010, ADR-0021) |
