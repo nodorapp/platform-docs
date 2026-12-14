@@ -62,3 +62,7 @@ What else was evaluated, and why it was rejected.
 | [0031](0031-offline-sync-scope-and-protocol.md) | Offline sync — scope, push, and pull protocol (refines ADR-0003) |
 | [0032](0032-support-tickets.md) | Support tickets added to the domain |
 | [0033](0033-checkout-link-redemption-and-entitlements-engine.md) | Checkout-link redemption and the entitlements engine (refines ADR-0010, ADR-0021) |
+| [0034](0034-mobile-architecture-flutter-feature-first-bloc.md) | Mobile architecture — Flutter, feature-first clean architecture with Bloc/Cubit (refines ADR-0005) |
+| [0035](0035-mobile-offline-sync-engine.md) | Mobile offline sync engine — adapts the reference app's pipeline to ADR-0031's protocol (refines ADR-0031) |
+| [0036](0036-mobile-billing-no-revenuecat.md) | Mobile billing — no RevenueCat, reads entitlements and redeems checkout links from the backend (confirms ADR-0009) |
+| [0037](0037-mobile-multi-tenancy-context.md) | Multi-tenancy context in mobile — path-scoped requests, `current_organization_id` for session landing only (refines ADR-0002, ADR-0031) |
