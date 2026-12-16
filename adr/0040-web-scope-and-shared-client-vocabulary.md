@@ -26,8 +26,12 @@ AppFailure>` taxonomy and named routes are a pattern worth echoing, not reinvent
   ADR-0033's flow, opened in a normal browser tab rather than an in-app browser view.
 - Tickets: list, respond (useful for staff triaging support from a desk, arguably more natural
   here than on mobile).
-- reports over observations, checkreports, and minutes — for oversight
-- checklist, sketch for checkreports
+- Checklist templates: full CRUD (organization-scoped; master/platform templates stay
+  read-only here), since a check report can't exist without one and mobile has no
+  template-authoring UI of its own to mirror.
+- Observations, check reports, and minutes: not read-only after all (see Consequences) — the
+  console can create a check report from a checklist template and fill it in, create/edit/hide
+  an observation, and create/finish/sign a minute, alongside the oversight dashboards.
 
 **Explicitly out of scope for v1:**
 - Anything requiring offline support (confirmed not needed for web).
@@ -47,10 +51,15 @@ AppFailure>` taxonomy and named routes are a pattern worth echoing, not reinvent
 
 ## Consequences
 
-- A clear "no data entry for field work" line keeps the console from slowly turning into a
-  second, worse mobile app.
-- Read-only reporting is the one assumption in this ADR that wasn't directly confirmed — flagged
-  so it's cheap to narrow or drop before any work starts on it.
+- The "no data entry for field work" line holds for observations and checklist filling as a
+  *mobile-native, in-the-field* activity (photo capture, on-site walkthroughs) — that stays
+  mobile-only. It does not hold for data entry generally: confirmed with the user that the
+  console creates check reports from templates, observations, and minutes directly, not just
+  oversight dashboards over them. This narrows the open question this ADR originally flagged
+  ("read-only reporting... wasn't directly confirmed") rather than reversing a settled decision.
+- Checklist *templates* are new, web-only authoring surface — mobile only ever picks from them,
+  never creates or edits one — so the console isn't mirroring an existing mobile screen here,
+  it's the first of its kind.
 - Shared vocabulary means a contributor who's worked on mobile can read the web client's error
   handling and routing without relearning conventions, at the cost of occasionally carrying a
   mobile-ism into web that doesn't perfectly fit a browser context (e.g. `CancelledFailure`,
