@@ -66,3 +66,6 @@ What else was evaluated, and why it was rejected.
 | [0035](0035-mobile-offline-sync-engine.md) | Mobile offline sync engine — adapts the reference app's pipeline to ADR-0031's protocol (refines ADR-0031) |
 | [0036](0036-mobile-billing-no-revenuecat.md) | Mobile billing — no RevenueCat, reads entitlements and redeems checkout links from the backend (confirms ADR-0009) |
 | [0037](0037-mobile-multi-tenancy-context.md) | Multi-tenancy context in mobile — path-scoped requests, `current_organization_id` for session landing only (refines ADR-0002, ADR-0031) |
+| [0038](0038-web-architecture-astro-marketing-react-console.md) | Web architecture — Astro for marketing, a separate React SPA for the console (refines ADR-0006) |
+| [0039](0039-web-authentication-google-only-jwt-exchange.md) | Web auth — Firebase Google sign-in only, same backend JWT exchange as mobile (refines ADR-0029) |
+| [0040](0040-web-scope-and-shared-client-vocabulary.md) | Web console scope, and shared vocabulary with mobile |
