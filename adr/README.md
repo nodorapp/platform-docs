@@ -69,3 +69,4 @@ What else was evaluated, and why it was rejected.
 | [0038](0038-web-architecture-astro-marketing-react-console.md) | Web architecture — Astro for marketing, a separate React SPA for the console (refines ADR-0006) |
 | [0039](0039-web-authentication-google-only-jwt-exchange.md) | Web auth — Firebase Google sign-in only, same backend JWT exchange as mobile (refines ADR-0029) |
 | [0040](0040-web-scope-and-shared-client-vocabulary.md) | Web console scope, and shared vocabulary with mobile |
+| [0041](0041-user-timezone-preference.md) | User-chosen timezone for displaying dates and times, with a zero-permission browser default |

@@ -17,8 +17,16 @@ carries an XSS trade-off mobile didn't have to make.
 
 ## Decision
 
-- Firebase Auth, **Google provider only**, via Firebase's web SDK (popup or redirect sign-in —
-  redirect preferred, fewer popup-blocker issues in corporate environments the console targets).
+- Firebase Auth, **Google provider only**, via Firebase's web SDK's popup sign-in
+  (`signInWithPopup`). Originally built with redirect sign-in (fewer popup-blocker issues in
+  corporate environments the console targets) but switched after it broke in local dev:
+  `getRedirectResult()` depends on a cross-domain storage relay with the Firebase `authDomain`
+  that current Chrome's third-party storage partitioning breaks on `localhost` — sign-in
+  completes against Google with no error, then silently bounces back to the login screen with
+  `getRedirectResult()` resolving `null`. Popup avoids that relay: the result comes back
+  directly from the call that opened it. If popup-blocker friction in some corporate network
+  turns out to matter in practice, that's a reason to revisit, not a reason this was wrong to
+  fix now.
 - The resulting Firebase ID token is exchanged at the same `POST /auth/login` the backend already
   exposes for mobile — no backend change needed for the exchange endpoint itself.
 - Token storage: the backend's **access JWT (15 min TTL) is kept in memory only** (a module-level
