@@ -36,7 +36,10 @@ and are called out below as a placeholder, not a settled number.
   organization, if that's the real intent) first. An organization where they are the *only*
   member has no one else to leave orphaned, so it doesn't block deletion — it is soft-deleted
   along with the account once the grace period lapses (below), the same as if they had deleted
-  it directly.
+  it directly. The request is also rejected if the user is the platform's sole remaining
+  platform admin — `AddPlatformAdmin` itself requires being one already, so letting the last one
+  delete their account would leave the platform with no way to ever add another, the same
+  invariant `RemovePlatformAdmin` already protects when an admin removes a peer.
 - **30-day recovery grace period**: signing back in (any successful `POST /auth/login`) within
   30 days of the deletion request clears `deleted_at` automatically — no separate "undelete"
   endpoint or confirmation step, the same way the account was in good standing before the
@@ -54,8 +57,9 @@ and are called out below as a placeholder, not a settled number.
   onto the person's actual PII, and is the standard way erasure-rights law is satisfied
   alongside a legitimate retention need, not a loophole around it. At the same purge step, the
   membership/organization cleanup deferred from the request step finally happens: membership in
-  organizations the user didn't own is removed, and organizations they solely owned are
-  soft-deleted.
+  organizations the user didn't own is removed (with that organization's usage counter
+  decremented the same way an ordinary member removal is), organizations they solely owned are
+  soft-deleted, and any platform-admin grant they held is dropped.
 - **Financial/tax records are retained under their own rule, not this one.** Several
   jurisdictions in both regions mandate keeping transaction/invoice records for a fixed number
   of years regardless of a user's deletion request (the exact figure varies by jurisdiction and
