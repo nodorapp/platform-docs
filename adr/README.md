@@ -70,3 +70,6 @@ What else was evaluated, and why it was rejected.
 | [0039](0039-web-authentication-google-only-jwt-exchange.md) | Web auth — Firebase Google sign-in only, same backend JWT exchange as mobile (refines ADR-0029) |
 | [0040](0040-web-scope-and-shared-client-vocabulary.md) | Web console scope, and shared vocabulary with mobile |
 | [0041](0041-user-timezone-preference.md) | User-chosen timezone for displaying dates and times, with a zero-permission browser default |
+| [0042](0042-account-deletion-grace-period-and-data-retention.md) | Self-service account deletion, a recovery grace period, and data retention |
+| [0043](0043-web-multitenancy-context.md) | Web multi-tenancy context — organization-scoped, no sticky project (refines ADR-0037) |
+| [0044](0044-python-worker-job-envelope-and-status-callback.md) | Python worker — job envelope, Redis Streams contract, and status callback to Go (refines ADR-0004) |
